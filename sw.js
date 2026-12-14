@@ -1,4 +1,4 @@
-const CACHE_NAME = 'asisten-walikelas-pro-v16';
+const CACHE_NAME = 'asisten-walikelas-pro-v17';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', e => {
